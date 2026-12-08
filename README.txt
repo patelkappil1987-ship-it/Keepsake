@@ -1,10 +1,7 @@
-Keepsake — WhatsApp-style Memory Chat
+Keepsake – No-login HTML app
 
-Upload to GitHub Pages:
-1. Replace the repository root index.html with this index.html.
-2. Commit the change.
-3. Refresh your GitHub Pages website.
+Upload the index.html file to the root of your GitHub Pages repository, replacing the existing index.html.
 
-No login, Supabase, or backend is required. Messages and attached files are saved in this browser's IndexedDB. Use Backup & Restore to move data between devices.
+Mobile: tap Backup in the bottom navigation or Backup & Restore in the page header. The Backup & Restore screen provides both Download backup and Restore backup. Choose the previously downloaded Keepsake JSON backup file, then tap Restore backup.
 
-The Share button uses the device/browser share sheet when supported. Otherwise, message text is copied or files are downloaded for manual sharing.
+Data is stored locally in this browser/device. Restoring imports the entries from the selected JSON backup into this browser. Keep your backup JSON file safe.
